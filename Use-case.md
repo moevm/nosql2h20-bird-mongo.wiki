@@ -8,6 +8,7 @@
 ![](https://sun9-53.userapi.com/R6SrcvuyLmvU9HJn4BvXdzo9Jpmf4PuP1FB4aw/yyoRZS7a2Fg.jpg)
 
 ### Чужой профиль
+На который можно попасть, кликнув на никнейм.
 ![](https://sun9-41.userapi.com/6cAP_iP-StHMyjrc8XPqWtp2aQoaZt6as3dlYw/NzV1LLgYUS8.jpg)
 
 ### Создание нового поста
