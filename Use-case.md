@@ -1,7 +1,9 @@
 ### Use case
+https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase.png
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase.png)
 
 ### Страница авторизации
+https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Auth.png
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Auth.png)
 
 ### Страница регистрации
