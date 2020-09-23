@@ -7,13 +7,16 @@ https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Auth.png
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Auth.png)
 
 ### Страница регистрации
+https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Register.png
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Register.png)
 
 ### Личный профиль
+https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Profile.png
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Profile.png)
 
 ### Чужой профиль
 На который можно попасть, кликнув на никнейм.
+https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Profile-non_personal.png
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Profile-non_personal.png)
 
 ### Создание нового поста
