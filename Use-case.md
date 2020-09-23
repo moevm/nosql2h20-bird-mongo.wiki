@@ -19,6 +19,7 @@
 ![](https://sun9-22.userapi.com/2V6X9vDRnGlcuQVt-VndcSk2vrso7GrJw9ST6Q/Z2sNkGZFCdw.jpg)
 
 ### Удаление своего поста
+Модальное окно
 ![](https://sun9-70.userapi.com/pXk4q2useVASaAxbNMVfvpeBc9NEG_mXyMrg0g/m8ryB07avrA.jpg)
 
 ### Общая лента
