@@ -1,6 +1,8 @@
 ### Use case
-![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase.png)
-https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase.png
+![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase1.png)
+https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase1.png
+![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase3.png)
+https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase3.png
 
 ### Страница авторизации
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Auth.png)
@@ -40,3 +42,19 @@ https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Feed.png
 ### Список личных достижений
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Achievements.png)
 https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Achievements.png
+
+### Комментирование поста
+![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Post_comments.png)
+https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Post_comments.png
+
+### Профиль админа
+![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Admin_Profile.png)
+https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Admin_Profile.png
+
+### Профиль админа. Импорт-Экспорт
+![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Admin_Profile-Import_Export.png)
+https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Admin_Profile-Import_Export.png
+
+### Профиль админа. Импорт-Экспорт режим загрузки
+![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Admin_Profile-Import_Export_modal-windows_explorer.png)
+https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Admin_Profile-Import_Export_modal-windows_explorer.png
