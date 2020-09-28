@@ -6,7 +6,8 @@ https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase3.png
 
 ## Обновленная версия с готового приложения
 Деплой на heroku - https://birdwatching-frontend.herokuapp.com/
-Высокое разрешение - https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase-updated.png
+
+Высокое разрешение картинки - https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase-updated.png
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase-updated.png)
 
 1. Авторизация
