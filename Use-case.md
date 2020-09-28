@@ -2,9 +2,20 @@
 Все элементы старой версии макета в высоком разрешении хранятся на репозитории - https://github.com/moevm/nosql2h20-bird-mongo/tree/master/UseCase
 
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase1.png)
+
 https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase1.png
+
+![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase2.png)
+
+https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase2.png
+
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase3.png)
+
 https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase3.png
+
+![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase4.png)
+
+https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase4.png
 
 ## Обновленная версия с готового приложения
 Деплой на heroku - https://birdwatching-frontend.herokuapp.com/
