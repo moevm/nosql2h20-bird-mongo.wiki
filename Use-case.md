@@ -1,8 +1,11 @@
-### Use case
+## Старая версия
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase1.png)
 https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase1.png
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase3.png)
 https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase3.png
+
+## Production версия
+![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase-updated.png)
 
 ## Сценарий использования
 **Сценарий использования** – «Генерация графика подбора одежды по мероприятиям»
