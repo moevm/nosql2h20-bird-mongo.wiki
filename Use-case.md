@@ -5,6 +5,7 @@ https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase1.png
 https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase3.png
 
 ## Обновленная версия с прототипа приложения
+Высокое разрешение - https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase-updated.png
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase-updated.png)
 
 1. Авторизация
