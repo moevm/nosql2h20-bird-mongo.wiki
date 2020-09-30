@@ -4,6 +4,9 @@
 Высокое разрешение картинки - https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase-updated.png
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase-updated.png)
 
+Добавлена статистика: Для обычного пользователя она индивидуальна, а для администратора включает в себя дополнительную информацию о сервисе.
+![](https://sun9-23.userapi.com/_jObSEtm9uvoiTnny4D5ijRi7Ich1jWvj6hQDw/NnV0fy9nkeA.jpg)
+
 1. Авторизация
 2. Регистрация
 3. Страница feed, где отображаются все посты всех пользователей в порядке от самого позднего до самого раннего. В feed всегда можно вернуться, нажав на "Birdwatching" в шапке сайта.
