@@ -5,7 +5,7 @@
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase-updated.png)
 
 Добавлена статистика: Для обычного пользователя она индивидуальна, а для администратора включает в себя дополнительную информацию о сервисе.
-![](https://sun9-23.userapi.com/_jObSEtm9uvoiTnny4D5ijRi7Ich1jWvj6hQDw/NnV0fy9nkeA.jpg)
+![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Statistics.jpg)
 
 1. Авторизация
 2. Регистрация
