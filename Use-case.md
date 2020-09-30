@@ -1,4 +1,4 @@
-## Обновленная версия макета со скриншотами готового приложения
+## Обновленная версия макета из скриншотов готового приложения
 Деплой на heroku - https://birdwatching-frontend.herokuapp.com/
 
 Высокое разрешение картинки - https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase-updated.png
