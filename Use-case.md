@@ -1,22 +1,3 @@
-## Старая версия
-Все элементы старой версии макета в высоком разрешении хранятся на репозитории - https://github.com/moevm/nosql2h20-bird-mongo/tree/master/UseCase
-
-![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase1.png)
-
-https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase1.png
-
-![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase2.png)
-
-https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase2.png
-
-![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase3.png)
-
-https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase3.png
-
-![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase4.png)
-
-https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase4.png
-
 ## Обновленная версия макета со скриншотами готового приложения
 Деплой на heroku - https://birdwatching-frontend.herokuapp.com/
 
@@ -83,5 +64,21 @@ https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase4.png
 3. Админ попадает на страницу Feed.
 4. Админ переходит на страницу "Profile".
 5. Админ нажимает на кнопку "Import/Export". Видит всплывающее меню.
-6. Админ выбирает, что он хочет сделать: инпортировать или экспортировать соответственно.
-7. В обоих случаях открывается всплывающее окно, для выбора места экспорта или инпорта.
+6. Админ выбирает, что он хочет сделать: импортировать или экспортировать соответственно.
+7. В обоих случаях открывается всплывающее окно, для выбора места экспорта или импорта.
+
+## Старая версия
+Все элементы старой версии макета в высоком разрешении хранятся на репозитории - https://github.com/moevm/nosql2h20-bird-mongo/tree/master/UseCase
+
+![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase1.png)
+![Высокое разрешение](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase1.png)
+
+![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase2.png)
+![Высокое разрешение](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase2.png)
+
+![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase3.png)
+![Высокое разрешение](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase3.png)
+
+![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase4.png)
+![Высокое разрешение](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase4.png)
+
