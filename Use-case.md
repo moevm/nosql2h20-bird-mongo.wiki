@@ -7,13 +7,8 @@
 Добавлена статистика: Для обычного пользователя она индивидуальна, а для администратора включает в себя дополнительную информацию о сервисе.
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Statistics.jpg)
 
-Макет отдельной страницы статистики, где будут:
-- форма для фильтрации временного диапазона
-- диаграмма, отображающая количество постов и комментариев
-![](https://sun9-26.userapi.com/x4LoAUxsgX7F-VQWr_P5zN13s8oOAQ5ilUym_Q/VWZ0xtlJfPY.jpg)
+![](https://sun9-41.userapi.com/vG7-wivJxnpcUOblLYD-DF8sWARi9p-A3wCp4A/MxWzw_15WHU.jpg)
 
-Cтраница для табличного представления списка пользователей с фильтрацией.
-![](https://sun9-24.userapi.com/Id56ATMk8qnyMt4nOuX7YzcAgFUpvO6rKbJDyA/Jb12Ax-MTwE.jpg)
 
 1. Авторизация
 2. Регистрация
@@ -80,6 +75,14 @@ Cтраница для табличного представления спис�
 
 ## Старая версия
 Все элементы старой версии макета в высоком разрешении хранятся на репозитории - https://github.com/moevm/nosql2h20-bird-mongo/tree/master/UseCase
+
+Макет отдельной страницы статистики, где будут:
+- форма для фильтрации временного диапазона
+- диаграмма, отображающая количество постов и комментариев
+![](https://sun9-26.userapi.com/x4LoAUxsgX7F-VQWr_P5zN13s8oOAQ5ilUym_Q/VWZ0xtlJfPY.jpg)
+
+Cтраница для табличного представления списка пользователей с фильтрацией.
+![](https://sun9-24.userapi.com/Id56ATMk8qnyMt4nOuX7YzcAgFUpvO6rKbJDyA/Jb12Ax-MTwE.jpg)
 
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase1.png)
 
