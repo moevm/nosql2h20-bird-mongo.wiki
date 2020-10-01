@@ -2,6 +2,7 @@
 Деплой на heroku - https://birdwatching-frontend.herokuapp.com/
 
 Добавлена статистика: Для обычного пользователя она индивидуальна, а для администратора включает в себя дополнительную информацию о сервисе.
+
 ![](https://sun9-41.userapi.com/vG7-wivJxnpcUOblLYD-DF8sWARi9p-A3wCp4A/MxWzw_15WHU.jpg)
 
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Statistics.jpg)
