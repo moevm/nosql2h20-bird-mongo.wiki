@@ -1,14 +1,13 @@
 ## Обновленная версия макета из скриншотов готового приложения
 Деплой на heroku - https://birdwatching-frontend.herokuapp.com/
 
-Высокое разрешение картинки - https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase-updated.png
-![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase-updated.png)
-
 Добавлена статистика: Для обычного пользователя она индивидуальна, а для администратора включает в себя дополнительную информацию о сервисе.
 ![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/Statistics.jpg)
 
 ![](https://sun9-41.userapi.com/vG7-wivJxnpcUOblLYD-DF8sWARi9p-A3wCp4A/MxWzw_15WHU.jpg)
 
+Высокое разрешение картинки - https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase-updated.png
+![](https://github.com/moevm/nosql2h20-bird-mongo/blob/master/UseCase/UseCase-updated.png)
 
 1. Авторизация
 2. Регистрация
